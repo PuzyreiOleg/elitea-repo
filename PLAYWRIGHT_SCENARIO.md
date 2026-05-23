@@ -6,3 +6,5 @@
 4. Verify that the "Client Work" text is visible on the page.
 
 Verification: Client Work text is visible on https://www.epam.com/services/client-work
+
+Validation notes: The flow was exercised in-browser by opening EPAM, expanding Services, and selecting "Explore Our Client Work".
